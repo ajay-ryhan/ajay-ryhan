@@ -24,7 +24,7 @@ I'm a QA professional passionate about software quality, test automation, and co
 
 A personal project where I collect, curate, and organize QA interview questions topic-wise to help testers prepare for technical interviews.
 
-🔗 https://qa-interview-hub.ajay-ryhan.workers.dev/
+🔗 https://techspace-x.ajay-ryhan.workers.dev/
 
 ### 📄 Resume
 
